@@ -7,6 +7,8 @@
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenTender)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/tender-qualification?utm_source=github&utm_medium=readme&utm_campaign=OpenTender): working internal apps you add to your workspace and adapt to your business.
+
 Decide whether you can bid, before anyone writes a word of the bid. Most tender
 tools help you write faster, but writing was never what lost the bid. One
 mandatory certificate you do not hold, found on the afternoon of the deadline,
