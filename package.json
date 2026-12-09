@@ -10,8 +10,8 @@
     "deploy": "clawnify deploy"
   },
   "dependencies": {
-    "@clawnify/app": "^0.1.0",
-    "@clawnify/db": "^0.4.1",
+    "@clawnify/app": "^0.4.18",
+    "@clawnify/db": "^0.4.4",
     "@tailwindcss/vite": "^4.2.2",
     "fflate": "^0.8.2",
     "hono": "^4.6.0",
